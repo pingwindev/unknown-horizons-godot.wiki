@@ -1,1 +1,3 @@
-Welcome to the godot-port wiki!
+Current buildings:
+
+https://unknown-horizons.readthedocs.io/en/latest/buildings.html
